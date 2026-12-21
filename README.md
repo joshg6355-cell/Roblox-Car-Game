@@ -1,2 +1,2 @@
 # Roblox-Car-Game
-Fun car game I am making as a solo dev.
+An immersive open-world driving and roleplay experience set in a detailed coastal city. Explore a large map, purchase and customize a wide variety of vehicles, build your own lifestyle, work different jobs, and interact with other players. Featuring realistic vehicle handling, detailed environments, an interactive economy, dealerships, and multiplayer roleplay, the game aims to create an engaging and realistic driving experience.
