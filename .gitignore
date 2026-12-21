@@ -1,0 +1,19 @@
+# Roblox Studio build artifacts
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+*.lock
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Temporary / generated outputs
+__pycache__/
+*.pyc
+/Roblox-Car-Game-GitHub.zip
